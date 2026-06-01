@@ -1,0 +1,58 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyTube - Video Sharing Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+  <div class="navbar-container">
+    <div class="logo">🎬 MyTube</div>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search videos...">
+      <button id="searchBtn">🔍</button>
+    </div>
+    <div class="user-menu">
+      <button class="user-btn">👤 Sign In</button>
+    </div>
+  </div>
+</nav>
+
+<!-- Sidebar -->
+<div class="container">
+  <aside class="sidebar">
+    <div class="sidebar-item active">🏠 Home</div>
+    <div class="sidebar-item">🔥 Trending</div>
+    <div class="sidebar-item">📚 Subscriptions</div>
+    <div class="sidebar-item">👤 My Channel</div>
+    <div class="sidebar-item">⏱️ Watch Later</div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <h2>Recommended Videos</h2>
+    <div class="videos-grid" id="videosGrid">
+      <!-- Videos will be generated here by JavaScript -->
+    </div>
+
+    <section class="contact-card-section">
+      <div class="contact-card">
+        <h2>My Website</h2>
+        <p class="owner">Owner: Zain Galkala</p>
+        <p>Email:<br>zainabbasjk50@gmail.com</p>
+        <p>Phone:<br>03013966185</p>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
